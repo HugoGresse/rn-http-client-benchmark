@@ -104,3 +104,7 @@ next to a 200 ms round trip, but it adds up on screens that chain requests, and 
   `app/src/bench.ts` the scenarios and the measurement loop.
 - `server/server.mjs`: the payloads and the run endpoints (`/config`, `/start`, `/results`), no dependency.
 - `scripts/`: `run.mjs` (build, install, run), `report.mjs` (tables), `bundle-size.mjs` (size added by each library).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
