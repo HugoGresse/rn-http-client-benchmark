@@ -1,0 +1,40 @@
+{
+ "platform": "android",
+ "baseline": {
+  "js": 872093,
+  "gzip": 214060,
+  "hbc": 1244989
+ },
+ "rows": [
+  {
+   "transport": "axios",
+   "jsKB": 64.5810546875,
+   "gzipKB": 22.7333984375,
+   "hbcKB": 127.1689453125
+  },
+  {
+   "transport": "fetch",
+   "jsKB": 0.880859375,
+   "gzipKB": 0.314453125,
+   "hbcKB": 2.3837890625
+  },
+  {
+   "transport": "xhr",
+   "jsKB": 0.865234375,
+   "gzipKB": 0.3388671875,
+   "hbcKB": 1.6201171875
+  },
+  {
+   "transport": "ky",
+   "jsKB": 54.220703125,
+   "gzipKB": 14.3427734375,
+   "hbcKB": 110.744140625
+  },
+  {
+   "transport": "ofetch",
+   "jsKB": 20.392578125,
+   "gzipKB": 7.2490234375,
+   "hbcKB": 47.8115234375
+  }
+ ]
+}

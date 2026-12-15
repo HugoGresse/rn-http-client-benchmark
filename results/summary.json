@@ -1,0 +1,924 @@
+{
+ "versions": {
+  "react-native": "0.86.2",
+  "axios": "1.22.0",
+  "ky": "2.3.0",
+  "ofetch": "1.5.1"
+ },
+ "summaries": {
+  "android": {
+   "config": {
+    "iterations": 30,
+    "warmup": 3,
+    "scenarios": [
+     "getSmall",
+     "getMedium",
+     "getLarge",
+     "postJson",
+     "upload",
+     "burst"
+    ],
+    "runId": "2026-12-15T09-42-50-836Z"
+   },
+   "device": {
+    "os": "android",
+    "version": 37,
+    "constants": {
+     "uiMode": "normal",
+     "reactNativeVersion": {
+      "minor": 86,
+      "prerelease": null,
+      "patch": 2,
+      "major": 0
+     },
+     "isTesting": false,
+     "Brand": "google",
+     "Manufacturer": "Google",
+     "Release": "17",
+     "Fingerprint": "google/sdk_gphone16k_arm64/emu64a16k:17/CP31.260623.012/16064790:user/dev-keys",
+     "Serial": "unknown",
+     "Model": "sdk_gphone16k_arm64",
+     "Version": 37
+    }
+   },
+   "timerZeroMedianMs": 16.64,
+   "scenarios": [
+    {
+     "scenario": "getSmall",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 11.114999999999998,
+        "p25": 8.4925,
+        "p75": 14.51,
+        "p95": 21.03649999999999
+       },
+       "allocKB": 51
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 19.555,
+        "p25": 17.94,
+        "p75": 32.7625,
+        "p95": 52.40749999999999
+       },
+       "allocKB": 31
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 11.175,
+        "p25": 8.1325,
+        "p75": 13.5475,
+        "p95": 24.940999999999974
+       },
+       "allocKB": 15
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 19.66,
+        "p25": 17.7475,
+        "p75": 26.575,
+        "p95": 38.7695
+       },
+       "allocKB": 55.5
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 17.755000000000003,
+        "p25": 16.355,
+        "p75": 19.975,
+        "p95": 38.92549999999998
+       },
+       "allocKB": 34
+      }
+     ]
+    },
+    {
+     "scenario": "getMedium",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 12.774999999999999,
+        "p25": 9.9475,
+        "p75": 15.275,
+        "p95": 24.700499999999977
+       },
+       "allocKB": 187
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 22.265,
+        "p25": 20.732499999999998,
+        "p75": 32.62,
+        "p95": 41.6035
+       },
+       "allocKB": 167
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 10.385,
+        "p25": 8.26,
+        "p75": 16.515,
+        "p95": 21.5275
+       },
+       "allocKB": 150
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 23.125,
+        "p25": 19.4075,
+        "p75": 32.12,
+        "p95": 37.977999999999994
+       },
+       "allocKB": 190
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 24.67,
+        "p25": 22.025000000000002,
+        "p75": 33.0325,
+        "p95": 45.823
+       },
+       "allocKB": 169
+      }
+     ]
+    },
+    {
+     "scenario": "getLarge",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 39.41,
+        "p25": 27.3375,
+        "p75": 41.755,
+        "p95": 51.403999999999996
+       },
+       "allocKB": 1207
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 55.835,
+        "p25": 47.54,
+        "p75": 66.17,
+        "p95": 92.38249999999996
+       },
+       "allocKB": 1185
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 34.905,
+        "p25": 27.115,
+        "p75": 50.287499999999994,
+        "p95": 60.946499999999965
+       },
+       "allocKB": 1168
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 60.155,
+        "p25": 50.8025,
+        "p75": 70.82,
+        "p95": 80.77899999999998
+       },
+       "allocKB": 1212
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 93.735,
+        "p25": 66.545,
+        "p75": 112.2175,
+        "p95": 133.1805
+       },
+       "allocKB": 1187
+      }
+     ]
+    },
+    {
+     "scenario": "postJson",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 56.585,
+        "p25": 51.6475,
+        "p75": 59.835,
+        "p95": 76.979
+       },
+       "allocKB": 60
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 67.755,
+        "p25": 67.045,
+        "p75": 69.87,
+        "p95": 123.61799999999997
+       },
+       "allocKB": 38
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 54.325,
+        "p25": 52.5,
+        "p75": 56.9175,
+        "p95": 107.97249999999988
+       },
+       "allocKB": 21
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 68.13,
+        "p25": 67.0025,
+        "p75": 70.82000000000001,
+        "p95": 120.7144999999999
+       },
+       "allocKB": 61
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 68.12,
+        "p25": 66.805,
+        "p75": 69.685,
+        "p95": 85.06599999999999
+       },
+       "allocKB": 39
+      }
+     ]
+    },
+    {
+     "scenario": "upload",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 162.04500000000002,
+        "p25": 130.8425,
+        "p75": 211.4775,
+        "p95": 260.56399999999996
+       },
+       "allocKB": 52
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 174.695,
+        "p25": 137.5475,
+        "p75": 216.79,
+        "p95": 242.464
+       },
+       "allocKB": 31
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 197.76,
+        "p25": 133.965,
+        "p75": 221.5325,
+        "p95": 327.8315
+       },
+       "allocKB": 15
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 199.47500000000002,
+        "p25": 154.6625,
+        "p75": 250.86,
+        "p95": 525.8634999999998
+       },
+       "allocKB": 54.5
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 150.405,
+        "p25": 126.97250000000001,
+        "p75": 195.0475,
+        "p95": 286.64999999999986
+       },
+       "allocKB": 33.5
+      }
+     ]
+    },
+    {
+     "scenario": "burst",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 58.095,
+        "p25": 45.6475,
+        "p75": 75.0025,
+        "p95": 90.37599999999998
+       },
+       "allocKB": 1886
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 76.12,
+        "p25": 57.472500000000004,
+        "p75": 92.6925,
+        "p95": 125.1095
+       },
+       "allocKB": 1692.5
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 49.504999999999995,
+        "p25": 41.28,
+        "p75": 66.82000000000001,
+        "p95": 84.57349999999998
+       },
+       "allocKB": 1518
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 77.095,
+        "p25": 60.915,
+        "p75": 89.6575,
+        "p95": 150.9374999999999
+       },
+       "allocKB": 1961.5
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 104.84,
+        "p25": 87.55,
+        "p75": 121.455,
+        "p95": 147.53099999999995
+       },
+       "allocKB": 1713.5
+      }
+     ]
+    }
+   ]
+  },
+  "ios": {
+   "config": {
+    "iterations": 30,
+    "warmup": 3,
+    "scenarios": [
+     "getSmall",
+     "getMedium",
+     "getLarge",
+     "postJson",
+     "upload",
+     "burst"
+    ],
+    "runId": "2026-12-15T09-45-16-047Z"
+   },
+   "device": {
+    "os": "ios",
+    "version": "26.5",
+    "constants": {
+     "systemName": "iOS",
+     "interfaceIdiom": "phone",
+     "osVersion": "26.5",
+     "isMacCatalyst": false,
+     "isTesting": false,
+     "forceTouchAvailable": false,
+     "reactNativeVersion": {
+      "major": 0,
+      "minor": 86,
+      "patch": 2
+     }
+    }
+   },
+   "timerZeroMedianMs": 16.64,
+   "scenarios": [
+    {
+     "scenario": "getSmall",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 5.26,
+        "p25": 3.7675,
+        "p75": 5.9725,
+        "p95": 7.101
+       },
+       "allocKB": 83
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 17.08,
+        "p25": 16.8325,
+        "p75": 17.3975,
+        "p95": 18.2375
+       },
+       "allocKB": 50
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 4.42,
+        "p25": 2.625,
+        "p75": 5.325,
+        "p95": 6.127499999999999
+       },
+       "allocKB": 23
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 17.04,
+        "p25": 16.8625,
+        "p75": 17.2625,
+        "p95": 17.662
+       },
+       "allocKB": 94.5
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 17.18,
+        "p25": 16.7825,
+        "p75": 17.655,
+        "p95": 18.0655
+       },
+       "allocKB": 54
+      }
+     ]
+    },
+    {
+     "scenario": "getMedium",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 6.609999999999999,
+        "p25": 5.795,
+        "p75": 7.125,
+        "p95": 10.547999999999993
+       },
+       "allocKB": 273
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 18.23,
+        "p25": 17.9325,
+        "p75": 19.0875,
+        "p95": 19.683
+       },
+       "allocKB": 242
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 5.75,
+        "p25": 4.5375000000000005,
+        "p75": 6.595,
+        "p95": 7.9929999999999986
+       },
+       "allocKB": 213
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 18.31,
+        "p25": 17.82,
+        "p75": 18.77,
+        "p95": 19.9755
+       },
+       "allocKB": 285
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 21.11,
+        "p25": 19.9025,
+        "p75": 21.41,
+        "p95": 22.467
+       },
+       "allocKB": 246
+      }
+     ]
+    },
+    {
+     "scenario": "getLarge",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 11.915,
+        "p25": 9.655,
+        "p75": 13.6525,
+        "p95": 17.2095
+       },
+       "allocKB": 1700
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 26.875,
+        "p25": 25.435000000000002,
+        "p75": 28.84,
+        "p95": 30.0865
+       },
+       "allocKB": 1667
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 13.175,
+        "p25": 10.572500000000002,
+        "p75": 14.36,
+        "p95": 16.4395
+       },
+       "allocKB": 1635
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 27,
+        "p25": 24.25,
+        "p75": 28.2775,
+        "p95": 30.171499999999995
+       },
+       "allocKB": 1723
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 36.59,
+        "p25": 34.6625,
+        "p75": 37.9825,
+        "p95": 40.3885
+       },
+       "allocKB": 1671
+      }
+     ]
+    },
+    {
+     "scenario": "postJson",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 5.145,
+        "p25": 4.235,
+        "p75": 5.525,
+        "p95": 7.0144999999999955
+       },
+       "allocKB": 96
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 16.86,
+        "p25": 16.4675,
+        "p75": 17.095,
+        "p95": 17.793499999999998
+       },
+       "allocKB": 58
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 4.3,
+        "p25": 3.7,
+        "p75": 4.630000000000001,
+        "p95": 5.021
+       },
+       "allocKB": 31
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 16.975,
+        "p25": 16.77,
+        "p75": 17.52,
+        "p95": 17.906999999999996
+       },
+       "allocKB": 102.5
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 16.9,
+        "p25": 16.450000000000003,
+        "p75": 17.2025,
+        "p95": 17.911
+       },
+       "allocKB": 61
+      }
+     ]
+    },
+    {
+     "scenario": "upload",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 9.355,
+        "p25": 8.0125,
+        "p75": 10.195,
+        "p95": 13.163499999999994
+       },
+       "allocKB": 86
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 16.89,
+        "p25": 16.509999999999998,
+        "p75": 17.3125,
+        "p95": 17.7635
+       },
+       "allocKB": 50
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 8.325,
+        "p25": 7.3775,
+        "p75": 9.525,
+        "p95": 12.699499999999993
+       },
+       "allocKB": 23
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 16.985,
+        "p25": 16.39,
+        "p75": 17.3525,
+        "p95": 17.8655
+       },
+       "allocKB": 93
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 16.89,
+        "p25": 16.595,
+        "p75": 17.3025,
+        "p95": 33.8715
+       },
+       "allocKB": 54
+      }
+     ]
+    },
+    {
+     "scenario": "burst",
+     "rows": [
+      {
+       "transport": "axios",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 11.035,
+        "p25": 10.125,
+        "p75": 11.83,
+        "p95": 17.17249999999999
+       },
+       "allocKB": 2772
+      },
+      {
+       "transport": "fetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 22.11,
+        "p25": 21.5825,
+        "p75": 22.392500000000002,
+        "p95": 23.206
+       },
+       "allocKB": 2472.5
+      },
+      {
+       "transport": "xhr",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 11.985,
+        "p25": 10.11,
+        "p75": 14.275,
+        "p95": 24.008499999999994
+       },
+       "allocKB": 2162
+      },
+      {
+       "transport": "ky",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 22.16,
+        "p25": 21.945,
+        "p75": 22.4125,
+        "p95": 35.297
+       },
+       "allocKB": 2941
+      },
+      {
+       "transport": "ofetch",
+       "n": 30,
+       "failures": 0,
+       "errors": [],
+       "ms": {
+        "median": 30.305,
+        "p25": 29.855,
+        "p75": 30.685,
+        "p95": 35.191
+       },
+       "allocKB": 2505
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
